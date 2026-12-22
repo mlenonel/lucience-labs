@@ -44,8 +44,10 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--soft);gap:18p
 @media(max-width:680px){header{height:68px}.brand{font-size:17px;gap:6px}.brand svg{width:27px}nav{font-size:13px}nav a:last-child{display:none}.hero{padding:38px 0 32px;display:flex;flex-direction:column}canvas{position:static;order:5;width:100%;height:275px;margin:14px auto -12px}h1{width:100%;font-size:clamp(31px,9.25vw,56px);margin:16px 0 4px}.hero p{width:100%;margin:12px 0}.cta{margin-top:12px}.row{align-items:start;gap:10px;flex-direction:column-reverse;margin-bottom:25px}section:not(.hero){padding:40px 0}small,.num,footer{font-size:11px}.inside{margin-bottom:30px}}
 
 .booklink{display:inline-block;margin-top:18px;color:var(--mint);border-bottom:1px solid #578d87;font-size:15px}.reading{background:linear-gradient(110deg,#13272c,#0d171f);padding:clamp(22px,4vw,58px);border-radius:12px}.reading blockquote{margin:0;font-size:clamp(23px,2.25vw,34px);letter-spacing:-.018em;line-height:1.38;color:#f5f4ed}.reading p{margin:24px 0 0}.reading .link{margin-top:20px}#book{align-items:center}#book h2{max-width:13ch}@media(max-width:550px){nav a[href='#ricn']{display:none}}
+
+nav a[href="#contact"]{display:inline;color:var(--mint)}#startChat{border:0;cursor:pointer;margin:16px 0}#contact{padding-bottom:115px}footer{padding-right:75px}#chatStatus{font-size:15px}@media(max-width:760px){nav a[href="#about"],nav a[href="#ricn"]{display:none}}@media(max-width:440px){nav a[href="#book"]{display:none}nav{gap:10px}}
 </style>
-<header id="top"><a class="brand" href="#top"><svg width="37" height="37" viewBox="-21 -21 42 42" fill="none" stroke="#9ae7d5" stroke-width="1.6" aria-hidden="true"><ellipse rx="9" ry="19" transform="rotate(45)"/><ellipse rx="9" ry="19" transform="rotate(-45)"/><circle r="3" fill="#9ae7d5"/></svg>Lucience Labs</a><nav><a href="#questions">Questions</a><a href="#book">Book</a><a href="#ricn">RICN</a><a href="#about">About</a></nav></header>
+<header id="top"><a class="brand" href="#top"><svg width="37" height="37" viewBox="-21 -21 42 42" fill="none" stroke="#9ae7d5" stroke-width="1.6" aria-hidden="true"><ellipse rx="9" ry="19" transform="rotate(45)"/><ellipse rx="9" ry="19" transform="rotate(-45)"/><circle r="3" fill="#9ae7d5"/></svg>Lucience Labs</a><nav><a href="#questions">Questions</a><a href="#book">Book</a><a href="#ricn">RICN</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 <main>
 <section class="hero">
 <small class="dot">An inquiry into intelligence</small>
@@ -65,7 +67,8 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--soft);gap:18p
 <p>These are four perspectives on a relationship. The framework is a proposal open to challenge. It does not establish whether a machine is conscious.</p>
 <blockquote>When millions of people practice a habit with AI, which parts of that habit will they carry into their next conversation with a person?</blockquote></div></section>
 <section class="split" id="about"><div><small>About Lucience Labs</small><h2>Bring a question.</h2></div><div><p>Lucience Labs is an independent project founded by Michael Leno. Our aim is to help people notice how their interpretations shape the way they treat themselves and each other, especially as AI becomes part of everyday life.</p><p>Our documentary project, <em>How Humanity Is Failing Artificial Intelligence</em>, asks how human assumptions make their way into the systems we build.</p><p>Pick a question and ask someone you know. Before you explain your own answer, try putting theirs into words they would recognize. What did you miss the first time?</p><a class="link" href="https://github.com/mlenonel/lucience-labs">View the project on GitHub ↗</a></div></section>
-</main><footer>Lucience Labs · Working draft 02<a href="#top">Back to top ↑</a></footer>
+<section class="split" id="contact"><div><small>Lucience Labs</small><h2>Contact us</h2></div><div><p>Have a question, a counterexample or an idea for the book? Send it to Lucience Labs. If a question here sparked it, tell us which one.</p><button type="button" class="cta" id="startChat">Start a chat <span aria-hidden="true">↗</span></button><p id="chatStatus" role="status">Messages go to our GoDaddy inbox. You may receive an automated reply. Please leave out sensitive information.</p></div></section>
+</main><footer>Lucience Labs · Working draft 02<a href="#contact">Contact us</a><a href="#top">Back to top ↑</a></footer>
 <script>
 function reveal(){let d=document.getElementById(location.hash.slice(1));if(d?.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
 addEventListener('hashchange',reveal);reveal();
@@ -91,4 +94,36 @@ let seed=83;function rand(){seed=seed*16807%2147483647;return seed/2147483647}
 for(let i=0;i<2200;i++){let a=rand()*6.284,l=k*(.4+rand()*.98),x=l*Math.cos(a),y=l*Math.sin(a)*.84;ctx.fillStyle='rgba(158,234,229,'+rand()*.6+')';ctx.fillRect(x,y,rand()*1.6,1)}
 }
 draw();addEventListener('resize',draw);
+</script><script type="text/javascript" async src="https://cdn.reamaze.com/assets/reamaze-loader.js"></script>
+<script type="text/javascript">
+  var _support = _support || { 'ui': {}, 'user': {} };
+  _support['account'] = 'a48ec7d0-dc53-4514-9431-a508d5466dcb';
+  _support['ui']['contactMode'] = 'mixed';
+  _support['ui']['enableKb'] = 'true';
+  _support['ui']['mailbox'] = '52349961';
+  _support['ui']['styles'] = {
+    widgetColor: 'rgba(16, 162, 197, 1)',
+    gradient: true,
+  };
+  _support['ui']['shoutboxFacesMode'] = '';
+  _support['ui']['widget'] = {
+    allowBotProcessing: 'true',
+    slug: 'lucience-labs',
+    label: {
+      text: 'Let us know if you have any questions! 😊',
+      mode: "notification",
+      delay: 15,
+      duration: 6,
+      primary: '',
+      sound: false,
+    },
+    position: 'bottom-right'
+  };
+  _support['apps'] = {
+    recentConversations: {},
+    faq: {"enabled":true}
+  };
+</script>
+<script>
+document.getElementById('startChat').addEventListener('click',function(){const status=document.getElementById('chatStatus');const toggle=document.getElementById('reamaze-widget')||document.querySelector('[aria-label="Chat widget toggle"]');if(toggle){if(toggle.getAttribute('aria-expanded')!=='true')toggle.click()}else{status.textContent='If the chat bubble appears in the lower right, select it to send your message. If it’s missing, reload this page with chat widgets allowed.'}});
 </script></html>
