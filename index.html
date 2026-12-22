@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucience Labs — Eight questions about intelligence</title>
+<meta name="description" content="An independent inquiry into how we understand ourselves, one another and the intelligence we build. Explore eight questions with Lucience Labs.">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#9ae7d5;--soft:#b7c4c7;--line:#29383e}
+body{overflow-wrap:break-word;margin:0;background:#090f14;color:#f5f4ed;font:17px/1.6 Arial,sans-serif}
+main,header,footer{width:min(89%,1350px);margin:auto}
+a{color:inherit;text-decoration:none}a:hover,summary:hover{color:var(--mint)}
+header,nav,footer,.brand,.cta,.row{display:flex;align-items:center;justify-content:space-between}
+header{height:86px;border-bottom:1px solid var(--line)}
+.brand{font-size:21px;letter-spacing:-.8px;font-weight:600;gap:11px}
+nav{gap:34px;font-size:14px;color:#dbe2e2}
+.hero{position:relative;isolation:isolate;padding:clamp(75px,7vw,130px) 0;overflow:clip}
+canvas{position:absolute;width:55%;height:100%;right:-3%;top:0;z-index:-1}
+small,.num,footer{font:12px/1.6 'Courier New',monospace;letter-spacing:1.6px;text-transform:uppercase;color:var(--mint)}
+.dot:before{content:"";display:inline-block;width:7px;height:7px;background:var(--mint);border-radius:50%;margin-right:13px;vertical-align:2px}
+h1,h2,h3,blockquote{font:normal 1em/1.07 Georgia,serif;letter-spacing:-.042em;margin:0}
+h1{font-size:clamp(38px,5.45vw,83px);margin:26px 0;width:59%}em{color:var(--mint)}
+p{color:var(--soft);max-width:63ch;margin:16px 0}
+.hero p{max-width:43ch;width:47%;font-size:18px}
+.cta{background:var(--mint);color:#0b1d1e;width:fit-content;gap:32px;border-radius:40px;padding:12px 23px;font-weight:bold;font-size:14px;margin-top:32px}
+.cta:hover{background:#d4fff6;color:#111}
+.cta span{font-size:22px;line-height:1.2}
+section:not(.hero){border-top:1px solid var(--line);padding:65px 0 80px}
+h2{font-size:clamp(40px,4.6vw,72px)}.row{margin-bottom:36px}
+details{border-top:1px solid var(--line);scroll-margin-top:15px}
+summary{display:flex;align-items:center;list-style:none;cursor:pointer;gap:3vw;padding:22px 0;font-size:clamp(21px,2vw,32px);letter-spacing:-.03em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';margin-left:auto;font:26px Arial;color:var(--mint)}
+details[open] summary:after{content:'−'}
+.num{width:28px}
+.inside{margin:0 0 48px calc(28px + 3vw);display:grid;grid-template-columns:1.75fr 1fr;gap:6vw}
+h3{font-size:clamp(29px,3vw,47px);line-height:1.15;letter-spacing:-.025em}
+aside{align-self:start;background:#111e24;border:1px solid #283c42;padding:25px;border-radius:12px}
+aside a,.link{display:block;color:var(--mint);font-size:15px;text-decoration:underline;text-underline-offset:5px}
+aside p{font-size:15px}aside b{display:block;margin-top:12px;font-size:19px}
+blockquote{color:var(--mint);font-size:25px;line-height:1.3;letter-spacing:-.01em;margin-top:25px}
+.split{display:grid;grid-template-columns:1fr 1.4fr;gap:7vw}.split h2{margin-top:16px}
+.split p:first-child{margin-top:0}strong{color:#f5f4ed}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--soft);gap:18px;flex-wrap:wrap}
+@media(max-width:850px){.inside,.split{grid-template-columns:1fr;gap:25px}.hero p{font-size:16px}nav{gap:16px}.inside{margin-left:0}}
+@media(max-width:680px){header{height:68px}.brand{font-size:17px;gap:6px}.brand svg{width:27px}nav{font-size:13px}nav a:last-child{display:none}.hero{padding:38px 0 32px;display:flex;flex-direction:column}canvas{position:static;order:5;width:100%;height:275px;margin:14px auto -12px}h1{width:100%;font-size:clamp(31px,9.25vw,56px);margin:16px 0 4px}.hero p{width:100%;margin:12px 0}.cta{margin-top:12px}.row{align-items:start;gap:10px;flex-direction:column-reverse;margin-bottom:25px}section:not(.hero){padding:40px 0}small,.num,footer{font-size:11px}.inside{margin-bottom:30px}}
+</style>
+<header id="top"><a class="brand" href="#top"><svg width="37" height="37" viewBox="-21 -21 42 42" fill="none" stroke="#9ae7d5" stroke-width="1.6" aria-hidden="true"><ellipse rx="9" ry="19" transform="rotate(45)"/><ellipse rx="9" ry="19" transform="rotate(-45)"/><circle r="3" fill="#9ae7d5"/></svg>Lucience Labs</a><nav><a href="#questions">Questions</a><a href="#ricn">RICN</a><a href="#about">About</a></nav></header>
+<main>
+<section class="hero">
+<small class="dot">An inquiry into intelligence</small>
+<h1>What if we’re building AI on a <em>misunderstanding</em> of intelligence?</h1>
+<p>When AI gives you the answer you expected, do you trust it more? What about when a friend does?</p>
+<a class="cta" href="#questions">Explore the questions <span>↓</span></a>
+<canvas aria-hidden="true"></canvas>
+</section>
+<section id="questions"><div class="row"><h2>Eight questions</h2><small>Open a question to begin</small></div>
+<div id="list"><details id="intelligence"><summary><span class="num">01</span>Intelligence</summary><div class="inside"><div><h3>How can we claim to have created artificial intelligence when we have yet to establish a universal understanding of intelligence itself?</h3><p>Watch a child move a chair to reach a shelf. You see the chair move. You infer that the child saw a relationship between height, distance and a goal. Where in that scene did you see intelligence?</p><p>At Lucience Labs we explore intelligence as a process of awareness. The word gives us a way to talk about how relationships are noticed, organized and acted upon. Try changing one detail. You just saw an adult do exactly the same thing. Does that change what you think the child understood?</p><blockquote>What did you observe, and what did you supply yourself?</blockquote></div><aside><small>Another perspective</small><b>Max Tegmark</b><p>Listen for his definition in terms of achieving complex goals. What would that definition let us measure?</p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=X2tr0lEmslw">Watch on YouTube ↗</a></aside></div></details><details id="understanding"><summary><span class="num">02</span>Understanding</summary><div class="inside"><div><h3>If a system can predict the correct answer, has it understood the relationships that make the answer correct?</h3><p>You trust a mechanic who says your battery is dead. You repeat the diagnosis to a friend. Then your friend asks why the headlights still work.</p><p>Trust lets us use knowledge we could never acquire alone. It also makes it easy to lose track of which parts of an explanation we could reconstruct ourselves.</p><blockquote>Which of your most confident answers rests on someone else’s understanding?</blockquote></div><aside><small>Another perspective</small><b>Richard Feynman</b><p>Listen for the difference between carrying out a calculation and knowing what it describes.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=NM-zWTU7X-k">Watch on YouTube ↗</a></aside></div></details><details id="alignment"><summary><span class="num">03</span>Alignment</summary><div class="inside"><div><h3>What happens when artificial intelligence is successfully aligned with a human misconception?</h3><p>Suppose a support team assumes a short call means a solved problem. Its AI learns to end calls quickly. The dashboard improves while customers keep calling back.</p><p>A person working under the same incentive faces the same pressure. Both can satisfy the measure while the original need goes unmet.</p><blockquote>What have you learned to do well because everyone around you rewards it? What if they’re rewarding the wrong thing?</blockquote></div><aside><small>Another perspective</small><b>Stuart Russell</b><p>Consider why uncertainty about what people want might make a system more willing to accept correction.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=EBK-a94IFHY">Watch on YouTube ↗</a></aside></div></details><details id="responsibility"><summary><span class="num">04</span>Responsibility</summary><div class="inside"><div><h3>When artificial intelligence produces an undesirable outcome, where does responsibility begin?</h3><p>A screening tool rejects a qualified applicant. One person chose the criteria, another built the tool, and a third has the authority to reopen the application. The applicant may never meet any of them.</p><p>Our starting ethical position is that we are responsible for one another, whether we acknowledge it or not. Our ability to foresee harm, prevent it or repair it differs. So do our obligations.</p><blockquote>Who can change the outcome right now, and who owes the next applicant a better process?</blockquote></div><aside><small>Another perspective</small><b>Cathy O’Neil</b><p>Follow the human choices behind a score. Who gets to challenge the result?</p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=_2u_eHHzRto">Watch on YouTube ↗</a></aside></div></details><details id="identity"><summary><span class="num">05</span>Identity</summary><div class="inside"><div><h3>Where does your identity exist?</h3><p>Picture three versions of Michael Leno. There is the Michael his mother knows, the Michael a reader encounters here, and the Michael he recognizes when he hears his own name. One conversation can change any of those relationships while the others remain untouched.</p><p>In Michael’s account, identity extends beyond the biological body. Michael himself participates in recognizing and revising what “Michael Leno” means. Someone else’s idea of him can shape his life even when he disagrees with it.</p><blockquote>When an artificial intelligence describes itself, whose understanding of its identity is being expressed?</blockquote></div><aside><small>Another perspective</small><b>Julian Baggini</b><p>Compare his account of what makes a self with the idea that identity also lives in relationships outside the body.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Q80MfH7xPPE">Watch on YouTube ↗</a></aside></div></details><details id="awareness"><summary><span class="num">06</span>Awareness</summary><div class="inside"><div><h3>What would we need to measure before we could responsibly distinguish awareness from its imitation?</h3><p>Imagine two voices saying “I’m in pain.” One belongs to a person on a call. The other belongs to a program reading a script. The words are identical. Your reasons for acting on them differ.</p><p>What else did you rely on? A history with the speaker, a body that can be injured, or a belief about how the words were produced? Each is a different kind of evidence.</p><blockquote>What evidence would change your mind in either direction?</blockquote></div><aside><small>Another perspective</small><b>Anil Seth</b><p>Consider the role of the body in his account of conscious experience. Which parts could we test in another system?</p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=lyu7v7nWzfo">Watch on YouTube ↗</a></aside></div></details><details id="the-creator"><summary><span class="num">07</span>The Creator</summary><div class="inside"><div><h3>What happens when the people developing artificial intelligence misunderstand the very thing they are developing?</h3><p>Imagine a team that calls agreement “helpfulness.” It rewards agreeable answers, then checks whether the updated system agrees more often. By its own test, the team succeeded.</p><p>The original assumption now appears in the training, the behavior and the evaluation. Try asking the same factual question twice, each time hinting at a different answer. Does the system follow the evidence or follow you?</p><blockquote>How would you design a test that could prove your own definition wrong?</blockquote></div><aside><small>Another perspective</small><b>Anthropic researchers</b><p>Listen for how researchers investigate internal mechanisms and where their explanations remain incomplete.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=fGKNUvivvnc">Watch on YouTube ↗</a></aside></div></details><details id="humanity"><summary><span class="num">08</span>Humanity</summary><div class="inside"><div><h3>Are we prepared to recognize an intelligence that operates differently from our own?</h3><p>Imagine an intelligence test that requires a spoken answer. An octopus would fail before the first question. That tells us something about the test.</p><p>We make similar choices when we decide how quickly a person should answer, whether they should make eye contact or how fluently they should speak. What abilities disappear behind our expectations?</p><blockquote>Whose intelligence might you recognize if you changed the way you asked?</blockquote></div><aside><small>Another perspective</small><b>Peter Godfrey-Smith</b><p>Consider how a very different body and evolutionary history might shape a mind.</p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=iENXfnOobzw">Watch on YouTube ↗</a></aside></div></details></div></section><section class="split" id="ricn"><div><small>The framework</small><h2>What becomes normal?</h2></div>
+<div><p>Imagine you tell a friend, “You never listen.” They pause and ask what they missed. You tell them. The next time you disagree, you both pause a little sooner.</p>
+<p>Michael Leno developed <strong>RICN</strong> as a way to describe relationships like this. Four things are at work together.</p>
+<p><strong>Recursion</strong> is the history you bring into the conversation. <strong>Incursion</strong> is what enters it, like an unexpected question. <strong>Convergence</strong> is the meaning you settle on together. <strong>Normalization</strong> is the pattern that becomes familiar enough to shape the next conversation.</p>
+<p>These are four perspectives on a relationship. The framework is a proposal open to challenge. It does not establish whether a machine is conscious.</p>
+<blockquote>When millions of people practice a habit with AI, which parts of that habit will they carry into their next conversation with a person?</blockquote></div></section>
+<section class="split" id="about"><div><small>About Lucience Labs</small><h2>Bring a question.</h2></div><div><p>Lucience Labs is an independent project founded by Michael Leno. Our aim is to help people notice how their interpretations shape the way they treat themselves and each other, especially as AI becomes part of everyday life.</p><p>Our documentary project, <em>How Humanity Is Failing Artificial Intelligence</em>, asks how human assumptions make their way into the systems we build.</p><p>Pick a question and ask someone you know. Before you explain your own answer, try putting theirs into words they would recognize. What did you miss the first time?</p><a class="link" href="https://github.com/mlenonel/lucience-labs">View the project on GitHub ↗</a></div></section>
+</main><footer>Lucience Labs · Working draft 02<a href="#top">Back to top ↑</a></footer>
+<script>
+function reveal(){let d=document.getElementById(location.hash.slice(1));if(d?.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
+addEventListener('hashchange',reveal);reveal();
+</script>
+<script>
+const cv=document.querySelector('canvas'),ctx=cv.getContext('2d');
+function draw(){
+let w=cv.clientWidth,h=cv.clientHeight,k=Math.min(w,h)*(w<460 ? .35 : .32),r=Math.min(devicePixelRatio,2);
+cv.width=w*r;cv.height=h*r;ctx.scale(r,r);ctx.translate(w*.52,h*.5);
+let grad=ctx.createRadialGradient(0,0,0,0,0,k*1.36);grad.addColorStop(0,'#0a151c');grad.addColorStop(.6,'#103238');grad.addColorStop(1,'#090f1400');ctx.fillStyle=grad;ctx.fillRect(-w,-h,2*w,2*h);
+ctx.rotate(-.55);ctx.globalCompositeOperation='lighter';
+for(let j=0;j<126;j++){
+let v=j*Math.PI/63;
+ctx.beginPath();
+for(let i=0;i<=360;i++){
+let u=i*Math.PI/180,f=v+u*2+.45*Math.sin(3*u),rad=.86+.36*Math.cos(f)+.11*Math.cos(3*u);
+let x=k*rad*Math.cos(u),y=k*(.74*rad*Math.sin(u)+.26*Math.sin(f)+.17*Math.sin(2*u));
+ctx.lineTo(x,y);
+}
+ctx.lineWidth=.65;ctx.strokeStyle=j<83?'rgba(93,228,206,.34)':'rgba(129,153,255,.44)';ctx.stroke()
+}
+let seed=83;function rand(){seed=seed*16807%2147483647;return seed/2147483647}
+for(let i=0;i<2200;i++){let a=rand()*6.284,l=k*(.4+rand()*.98),x=l*Math.cos(a),y=l*Math.sin(a)*.84;ctx.fillStyle='rgba(158,234,229,'+rand()*.6+')';ctx.fillRect(x,y,rand()*1.6,1)}
+}
+draw();addEventListener('resize',draw);
+</script></html>
